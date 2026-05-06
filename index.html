@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananya — Developer Portfolio</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">an<span>.</span>anya</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-tag">Available for Internships 👋</div>
+        <h1>Building the <em>future</em><br>one line at a time.</h1>
+        <p>Hi! I'm Ananya, a Computer Science student passionate about frontend development, UI design, and building things that actually look good.</p>
+        <div class="cta-group">
+          <a href="contact.html" class="btn-primary">Get in Touch</a>
+          <a href="about.html" class="btn-secondary">About Me →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills-section">
+      <p class="section-label">What I Know</p>
+      <h2 class="section-title">My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <h3>UI / UX Design</h3>
+          <p>Figma, Canva, wireframing, and creating beautiful interfaces that users love.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🌐</div>
+          <h3>Frontend Dev</h3>
+          <p>HTML, CSS, JavaScript, React. Building responsive, accessible websites.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">⚙️</div>
+          <h3>Backend Basics</h3>
+          <p>Node.js, Express, REST APIs. Learning full-stack development step by step.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🗄️</div>
+          <h3>Databases</h3>
+          <p>PostgreSQL, MongoDB. Storing and managing data for applications.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section">
+      <p class="section-label">My Work</p>
+      <h2 class="section-title">Recent Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-thumbnail">🥗</div>
+          <div class="project-info">
+            <h3>NutriAI — Diet Tracker</h3>
+            <p>An AI-powered calorie and nutrition tracking app built with React, Node.js, and OpenAI API.</p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">OpenAI</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-thumbnail">🧠</div>
+          <div class="project-info">
+            <h3>AI UpSkilL</h3>
+            <p>Adaptive onboarding engine that reads resumes and generates personalized learning roadmaps.</p>
+            <div class="tags">
+              <span class="tag">HTML/CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">FastAPI</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-thumbnail">✅</div>
+          <div class="project-info">
+            <h3>TaskFlow</h3>
+            <p>A full-stack task management app with authentication, REST API, and MongoDB.</p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 Ananya. All rights reserved.</p>
+      <p>Made with 💚 for Soft Nexis Internship</p>
+    </footer>
+
+  </div>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>

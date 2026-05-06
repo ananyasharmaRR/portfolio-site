@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Ananya</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">an<span>.</span>anya</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <div class="page-header">
+      <p class="section-label">Say Hello</p>
+      <h1>Contact Me</h1>
+      <p>Have a project in mind or want to connect? Drop me a message!</p>
+    </div>
+
+    <div class="contact-section">
+
+      <div class="contact-info">
+        <h2>Let's Talk</h2>
+        <p>I'm currently open to internship opportunities and freelance projects. Reach out through any of these channels.</p>
+        <div class="contact-links">
+          <a href="mailto:ananya@example.com" class="contact-link-item">
+            <div class="link-icon">📧</div>
+            <div>
+              <p class="link-label">Email</p>
+              <p class="link-text">ananya@example.com</p>
+            </div>
+          </a>
+          <a href="https://github.com/" target="_blank" class="contact-link-item">
+            <div class="link-icon">🐙</div>
+            <div>
+              <p class="link-label">GitHub</p>
+              <p class="link-text">github.com/ananya</p>
+            </div>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" class="contact-link-item">
+            <div class="link-icon">💼</div>
+            <div>
+              <p class="link-label">LinkedIn</p>
+              <p class="link-text">linkedin.com/in/ananya</p>
+            </div>
+          </a>
+          <div class="contact-link-item">
+            <div class="link-icon">📍</div>
+            <div>
+              <p class="link-label">Location</p>
+              <p class="link-text">India</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h2 style="font-family:'Syne',sans-serif;font-weight:700;font-size:1.2rem;margin-bottom:1.5rem;">Send a Message</h2>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Ananya Sharma" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="ananya@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Internship Opportunity" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Tell me about the opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="border:none;cursor:pointer;">
+            Send Message →
+          </button>
+          <div id="successMsg" style="display:none;color:#c8f06e;font-size:0.9rem;padding:1rem;background:rgba(200,240,110,0.08);border:1px solid rgba(200,240,110,0.2);border-radius:8px;">
+            ✅ Message sent! (In a real app, this would send an email.)
+          </div>
+        </form>
+      </div>
+
+    </div>
+
+    <footer>
+      <p>© 2025 Ananya. All rights reserved.</p>
+      <p>Made with 💚 for Soft Nexis Internship</p>
+    </footer>
+
+  </div>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    const form = document.getElementById('contactForm');
+    const successMsg = document.getElementById('successMsg');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      successMsg.style.display = 'block';
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>

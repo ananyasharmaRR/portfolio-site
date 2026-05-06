@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Ananya</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">an<span>.</span>anya</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <div class="page-header">
+      <p class="section-label">Get to Know Me</p>
+      <h1>About Me</h1>
+      <p>Computer Science student, frontend enthusiast, and someone who genuinely enjoys building things.</p>
+    </div>
+
+    <div class="about-section">
+
+      <div class="about-text">
+        <h2>Hey, I'm Ananya 👋</h2>
+        <p>I'm a <strong>Computer Science student</strong> currently in my 5th semester, based in India. I love the intersection of design and development — making things that are both beautiful and functional.</p>
+        <p>I started with HTML and CSS, picked up JavaScript, and I'm now working my way through <strong>React, Node.js, and databases</strong>. I believe you learn best by building real projects.</p>
+        <p>I participate in <strong>hackathons</strong> where I handle frontend and design. My most recent was the ArtPark CodeForge Hackathon at IISc Bangalore — a 48-hour AI innovation challenge.</p>
+        <p>I'm currently seeking internship opportunities where I can contribute to real projects and keep growing as a developer.</p>
+        <br>
+        <a href="contact.html" class="btn-primary">Let's Connect →</a>
+      </div>
+
+      <div>
+        <h2 style="font-family:'Syne',sans-serif;font-weight:700;font-size:1.2rem;margin-bottom:1.5rem;">My Journey</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <div class="timeline-content">
+              <h4>Soft Nexis Internship</h4>
+              <p>Full-stack development internship. Building TaskFlow — a real-world task management application.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <div class="timeline-content">
+              <h4>ArtPark CodeForge Hackathon</h4>
+              <p>48-hour AI hackathon at IISc Bangalore. Built "AI UpSkilL" — handled all frontend and design.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2024</div>
+            <div class="timeline-content">
+              <h4>Started Learning React & Node.js</h4>
+              <p>Expanded from frontend-only to full-stack. Built my first AI-powered app NutriAI.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2023</div>
+            <div class="timeline-content">
+              <h4>B.Tech Computer Science</h4>
+              <p>Started my degree. Fell in love with web development. Began with HTML, CSS, and JavaScript.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <section class="skills-section">
+      <p class="section-label">Tools & Technologies</p>
+      <h2 class="section-title">My Tech Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <h3>Design</h3>
+          <p>Figma · Canva · Photoshop basics</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">💻</div>
+          <h3>Frontend</h3>
+          <p>HTML5 · CSS3 · JavaScript · React</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🔧</div>
+          <h3>Backend</h3>
+          <p>Node.js · Express · REST APIs · FastAPI</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🗄️</div>
+          <h3>Database</h3>
+          <p>PostgreSQL · MongoDB</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🤖</div>
+          <h3>AI / ML</h3>
+          <p>OpenAI API · Prompt Engineering</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🛠️</div>
+          <h3>Dev Tools</h3>
+          <p>Git · GitHub · VS Code · Replit</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 Ananya. All rights reserved.</p>
+      <p>Made with 💚 for Soft Nexis Internship</p>
+    </footer>
+
+  </div>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>
